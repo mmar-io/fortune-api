@@ -1,0 +1,7 @@
+	build/
+	dist/
+	rpmbuild/
+	src/fortune/__pycache__/
+	src/fortune_python.egg-info/
+	src/fortune_python_api.egg-info/
+	uv.lock
